@@ -49,3 +49,18 @@ curl -X POST "http://127.0.0.1:8000/analyze" \
 - Successful LLM analysis requires a valid API key and available quota.
 - `/health` does not call the LLM.
 - Sample token-cost rates are placeholders; update them to current model pricing.
+
+  ## Demo Checklist
+
+- Start the FastAPI server.
+- Open Swagger UI at /docs.
+- Check the health endpoint.
+- Test resume upload.
+- Verify structured JSON output.
+- Test invalid file type and empty resume.
+
+## Limitations
+
+- LLM output may not always be correct.
+- Resume scoring can vary.
+- Human review is recommended.
